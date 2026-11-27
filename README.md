@@ -174,6 +174,7 @@ The application supports three languages:
 The application uses a custom MVC architecture with a modular structure to organize healthcare, administrative, pharmacy, and financial operations.
 
 For more technical information, see [Architecture Documentation](docs/architecture.md).
+For detailed functionality and module descriptions, see [Features Documentation](docs/features.md).
 
 ## Deployment Architecture
 
